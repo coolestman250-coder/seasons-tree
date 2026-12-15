@@ -1,0 +1,5 @@
+.pio/
+.vscode/
+release/
+draft_*_folder/
+*.zip
